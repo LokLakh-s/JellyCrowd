@@ -298,8 +298,8 @@ public sealed class ServarrDownloadClient : IDownloadClient
         }
 
         var requested = await RequestedEpisodesAsync(dispatch, cancellationToken).ConfigureAwait(false);
-        return await MapOntoAsync(config, dispatch, new Located(series, seriesId, false), tvdbId, requested, profile, null, cancellationToken).ConfigureAwait(false)
-          is null ? null : misaligned;
+        var mapped = await MapOntoAsync(config, dispatch, new Located(series, seriesId, false), tvdbId, requested, profile, null, cancellationToken).ConfigureAwait(false);
+        return mapped is null ? null : misaligned;
       }
 
       // One profile per show in Sonarr: a requester of another season with another preference can change it.

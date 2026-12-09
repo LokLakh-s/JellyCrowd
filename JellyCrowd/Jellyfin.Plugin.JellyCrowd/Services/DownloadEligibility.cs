@@ -42,9 +42,11 @@ public static class DownloadEligibility
     }
 
     var failingFor = nowUtc - (request.DispatchFailingSince ?? lastAttempt);
-    var wait = failingFor < TimeSpan.FromHours(1) ? TimeSpan.Zero
-      : failingFor < TimeSpan.FromDays(1) ? TimeSpan.FromHours(1)
-      : TimeSpan.FromHours(6);
+    var wait = failingFor < TimeSpan.FromHours(1)
+      ? TimeSpan.Zero
+      : failingFor < TimeSpan.FromDays(1)
+        ? TimeSpan.FromHours(1)
+        : TimeSpan.FromHours(6);
     return nowUtc - lastAttempt >= wait;
   }
 

@@ -107,8 +107,8 @@ public static class ServarrSeriesParser
     => element.TryGetProperty(property, out var value)
        && value.ValueKind == JsonValueKind.Number
        && value.TryGetInt32(out var number)
-      ? number
-      : null;
+         ? number
+         : null;
 
   private static string? GetString(JsonElement element, string property)
     => element.TryGetProperty(property, out var value) && value.ValueKind == JsonValueKind.String
