@@ -616,7 +616,15 @@ donc une visibilité d'un autre ordre qu'une bannière qu'on peut ne jamais ouvr
 - ☑ **Tests** : `PollPolicyTests`, `JsonPollStoreTests`, `PollsControllerTests` (.NET) + `poll.lib.test.js`
   (logique pure du front : quoi proposer, ce que « plus tard » retient, validité d'un bulletin).
 
-### M35 — Tri des listes de bibliothèque (Jellyfin 12)  ☑ *(livré)*
+### M35 — Tri des listes de bibliothèque (Jellyfin 12)  ✖ *(retiré le 09/12/2026, issue #29)*
+
+> **Retiré** : la barre d'outils native des bibliothèques est de nouveau affichée (issue #29). La règle qui
+> masquait les raccourcis de l'en-tête ne vise plus que la **première** barre de l'app bar
+> (`.MuiAppBar-root > .MuiToolbar-root:first-child`) : la barre de bibliothèque, seconde barre de la même app
+> bar avec ses boutons dans une pile enfant directe, n'est plus touchée. Lecture, aléatoire, filtres, tri,
+> affichage et pagination natifs reviennent ; ce contrôle de tri ferait doublon avec le **Tri** natif, il est
+> retiré avec ses tests et ses chaînes. Les autres règles d'en-tête (largeur, défilement sur téléphone) ont la
+> même portée, gardée par `tests/js/header-toolbar-scope.test.js`. L'historique ci-dessous reste pour mémoire.
 
 Jellyfin 12 a déplacé la barre d'outils de bibliothèque (lecture, aléatoire, filtres, **tri**, affichage)
 dans l'app bar, à l'intérieur de la **même pile MUI** que les raccourcis par bibliothèque que Jelly Crowd
