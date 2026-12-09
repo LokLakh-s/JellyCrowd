@@ -31,6 +31,11 @@ updates:
         update-types: [version-update:semver-major]
       - dependency-name: Jellyfin.Model
         update-types: [version-update:semver-major]
+      # MailKit ships in the plugin zip and 5.x reworked the send API (SendAsync takes an ISendRequest),
+      # which means rewriting and re-testing the SMTP path. Patch/minor (security fixes) still come in;
+      # the major waits until a fix or a need calls for it (PR #24, then #32, closed for that reason).
+      - dependency-name: MailKit
+        update-types: [version-update:semver-major]
 
   - package-ecosystem: github-actions
     directory: /

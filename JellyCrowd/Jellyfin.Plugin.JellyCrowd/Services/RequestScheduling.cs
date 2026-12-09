@@ -86,7 +86,7 @@ public static class RequestScheduling
       CultureInfo.InvariantCulture,
       DateTimeStyles.AssumeUniversal | DateTimeStyles.AdjustToUniversal,
       out var parsed)
-      ? DateTime.SpecifyKind(parsed, DateTimeKind.Utc)
-      : null;
+        ? DateTime.SpecifyKind(parsed, DateTimeKind.Utc)
+        : null;
   }
 }
