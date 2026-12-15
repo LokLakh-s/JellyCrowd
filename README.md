@@ -19,7 +19,7 @@ notifications, full UI branding and built-in stats — all in one plugin, **no a
 ---
 
 > [!IMPORTANT]
-> **Jelly Crowd's features are moving into a complete web client.** I'm working on **LokView**, a full client that
+> **Jelly Crowd's features are moving into a complete web client.** I'm working on **ViewLok**, a full client that
 > brings everything Jelly Crowd does (catalog, requests, quotas, notifications, statistics, branding…) natively, and
 > that I plan to publish openly, as an independent replacement for the stock Jellyfin web client.
 >
