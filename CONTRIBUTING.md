@@ -12,6 +12,9 @@ Open an issue first for anything beyond a bug fix or a typo. Jelly Crowd deliber
 integrated feature set rather than a plugin platform, so the useful conversation is usually about
 whether a feature belongs in it at all — and that conversation is cheaper before the code exists.
 
+New features now go to [ViewLok](https://github.com/LokLakh-s/ViewLok), Jelly Crowd's successor: here, bug fixes,
+security fixes and compatibility with new Jellyfin versions come first.
+
 Bug reports are always welcome with no preamble. The more of *your Jellyfin version, your Jelly Crowd
 version, what you did and what you expected* a report carries, the faster it gets fixed.
 

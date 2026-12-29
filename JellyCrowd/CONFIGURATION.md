@@ -4,6 +4,12 @@ Guide de configuration de chaque réglage du plugin. Tout se passe dans **Dashbo
 Jelly Crowd**, une page à onglets : **Demandes**, **Quotas utilisateurs**, **Réglages**,
 **Notifications**, **Téléchargement**.
 
+> [!NOTE]
+> Les fonctions de Jelly Crowd vivent désormais dans [ViewLok](https://github.com/LokLakh-s/ViewLok), une appli
+> complète pour Jellyfin, qui reprend les données du plugin : voir
+> [Coming from JellyCrowd](https://github.com/LokLakh-s/ViewLok/blob/main/docs/from-jellycrowd.md) (en anglais). Le
+> plugin reste maintenu, pour la sécurité et la compatibilité avec les nouvelles versions de Jellyfin.
+
 ## Prérequis
 
 - **Aucune dépendance de plugin.** Jelly Crowd injecte lui-même ses liens (**Catalog / Calendar /

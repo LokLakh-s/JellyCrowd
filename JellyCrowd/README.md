@@ -16,6 +16,9 @@ quotas, branding et statistiques, sans aucune dépendance tierce.
 > Le README public (présentation, fonctionnalités, installation, en anglais) est à la **racine du
 > dépôt** : [`../README.md`](../README.md). Ce dossier-ci porte les docs de travail, en français.
 
+> Les fonctions de Jelly Crowd vivent désormais dans [ViewLok](https://github.com/LokLakh-s/ViewLok) : le plugin ne
+> reçoit plus que la sécurité et la compatibilité avec les nouvelles versions de Jellyfin.
+
 ## Docs de ce dossier
 
 - [`CLAUDE.md`](./CLAUDE.md) — architecture, conventions, commandes de build/test.

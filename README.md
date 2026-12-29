@@ -19,12 +19,15 @@ notifications, full UI branding and built-in stats — all in one plugin, **no a
 ---
 
 > [!IMPORTANT]
-> **Jelly Crowd's features are moving into a complete web client.** I'm working on **ViewLok**, a full client that
-> brings everything Jelly Crowd does (catalog, requests, quotas, notifications, statistics, branding…) natively, and
-> that I plan to publish openly, as an independent replacement for the stock Jellyfin web client.
+> **Jelly Crowd's features now live in [ViewLok](https://github.com/LokLakh-s/ViewLok).** ViewLok is a complete client
+> for Jellyfin, an app of its own beside your server: everything Jelly Crowd does (catalog, requests, quotas,
+> notifications, statistics, branding…), with its own player and apps for the web, Android, Windows, macOS and Linux.
 >
-> This plugin **stays available and supported, but will only receive security and compatibility updates**: it will
-> keep being maintained for future Jellyfin versions, with no new features.
+> **Moving over keeps your data:** ViewLok takes over Jelly Crowd's requests, quotas, groups, children, reviews, polls,
+> notifications and settings. See [Coming from JellyCrowd](https://github.com/LokLakh-s/ViewLok/blob/main/docs/from-jellycrowd.md).
+>
+> This plugin **stays available and supported, but only receives security and compatibility updates**: it keeps
+> being maintained for future Jellyfin versions, with no new features.
 
 > [!TIP]
 > Think **Overseerr + Tautulli + a theme engine**, fused into your Jellyfin UI — requests, quotas,
@@ -128,6 +131,10 @@ notifications, full UI branding and built-in stats — all in one plugin, **no a
 
 > [!IMPORTANT]
 > Updates are automatic — new versions appear in the catalog (or install themselves if auto-updates are on).
+
+> [!TIP]
+> Setting up a new server? [ViewLok](https://github.com/LokLakh-s/ViewLok) is where new features go: see its
+> [installation guide](https://github.com/LokLakh-s/ViewLok/blob/main/docs/installation.md).
 
 ## 🛠️ Admin guide
 

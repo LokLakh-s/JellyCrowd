@@ -5,6 +5,10 @@ There's no extra account or app — you use your usual Jellyfin login.
 
 > This guide is for **users**. For server-side setup, see [`CONFIGURATION.md`](CONFIGURATION.md).
 
+> [!NOTE]
+> Jelly Crowd's features now live in [ViewLok](https://github.com/LokLakh-s/ViewLok), a complete app for Jellyfin. If
+> your server has moved to it, see [ViewLok's user guide](https://github.com/LokLakh-s/ViewLok/blob/main/docs/user-guide.md).
+
 **Install (admin, once):** in Jellyfin, go to *Dashboard → Plugins → Repositories → Add* and paste
 `https://raw.githubusercontent.com/LokLakh-s/JellyCrowd/main/manifest.json`, then install **Jelly Crowd**
 from the catalog and restart. Updates then arrive automatically.
