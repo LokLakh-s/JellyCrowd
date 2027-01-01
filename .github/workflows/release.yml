@@ -182,7 +182,7 @@ jobs:
 
       - name: Publish the GitHub release
         # Pinned to a commit, not a tag: a moving tag on a third-party action is a supply-chain hand-off.
-        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60  # v3
+        uses: softprops/action-gh-release@4b16ca36ffa01f3b44351ceb81325d21f48602d5  # v3
         with:
           tag_name: ${{ steps.bump.outputs.tag }}
           name: ${{ steps.bump.outputs.tag }}
